@@ -86,6 +86,9 @@ if (strtolower($message['text']) == "buttons template" || $message['text'] == "�
 - 在 `template.actions.type` 那可以使用的功能為 `postback` 、 `message` 、 `uri`。
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
+### 範例圖
+![](http://i.imgur.com/T15GOZV.png)
+
 ### 類型：confirm
 我們要讓機器人回傳確認模板訊息，Json 格式如下：
 ```json
@@ -150,6 +153,9 @@ if (strtolower($message['text']) == "confirm template" || $message['text'] == "�
 ***PS：文字最大 240 個字符 ***
 - 在 `template.actions.type` 那可以使用的功能為 `postback` 、 `message` 、 `uri`。
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
+
+### 範例圖
+![](http://i.imgur.com/F8FWKlu.png)
 
 ### 類型：carousel
 我們要讓機器人回傳旋轉木馬模板訊息，Json 格式如下：
@@ -285,5 +291,8 @@ if (strtolower($message['text']) == "carousel template" || $message['text'] == "
 ***PS：文字最大 120 個字符 (無設定圖片或標題)、文字最大 60 個字符 (有設定圖片或標題)***
 - 在 `template.columns.actions.type` 那可以使用的功能為 `postback` 、 `message` 、 `uri`。
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
+
+### 範例圖
+![](http://i.imgur.com/akCtYO6.png)
 
 官方文檔：https://devdocs.line.me/en/#template-messages
