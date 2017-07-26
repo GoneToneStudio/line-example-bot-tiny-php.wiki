@@ -39,4 +39,7 @@ if (strtolower($message['text']) == "audio" || $message['text'] == "音頻" || $
 ***PS：我們使用了 getID3 自動取得音樂長度，詳情請看專案***
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
+### 範例圖
+![](http://i.imgur.com/3ILLWrJ.png)
+
 官方文檔：https://devdocs.line.me/en/#audio
