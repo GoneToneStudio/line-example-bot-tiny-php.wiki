@@ -26,4 +26,7 @@ if (strtolower($message['text']) == "text" || $message['text'] == "文字"){
 ***PS：文字最大 2000 個字符***
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
+### 範例圖
+![](http://i.imgur.com/6MMPcZS.png)
+
 官方文檔：https://devdocs.line.me/en/#text
