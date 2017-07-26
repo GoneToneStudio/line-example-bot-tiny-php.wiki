@@ -85,4 +85,7 @@ if (strtolower($message['text']) == "imagemap" || $message['text'] == "圖像地
 - 在 `actions.type` 那可以使用的功能為 `uri` 、 `message`。
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
+### 範例圖
+![](http://i.imgur.com/qT504Qx.png)
+
 官方文檔：https://devdocs.line.me/en/#imagemap-message
