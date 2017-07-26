@@ -1,4 +1,4 @@
-#### 類型：buttons
+### 類型：buttons
 我們要讓機器人回傳按鈕模板訊息，Json 格式如下：
 ```json
 {
@@ -81,7 +81,7 @@ if (strtolower($message['text']) == "buttons template" || $message['text'] == "�
 - 在 `template.actions.type` 那可以使用的功能為 `postback` 、 `message` 、 `uri`。
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
-#### 類型：confirm
+### 類型：confirm
 我們要讓機器人回傳確認模板訊息，Json 格式如下：
 ```json
 {
@@ -146,7 +146,7 @@ if (strtolower($message['text']) == "confirm template" || $message['text'] == "�
 - 在 `template.actions.type` 那可以使用的功能為 `postback` 、 `message` 、 `uri`。
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
-#### 類型：carousel
+### 類型：carousel
 我們要讓機器人回傳旋轉木馬模板訊息，Json 格式如下：
 ```json
 {
