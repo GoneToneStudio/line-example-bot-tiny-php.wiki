@@ -30,4 +30,7 @@ if (strtolower($message['text']) == "image" || $message['text'] == "圖片"){
 ***PS：必須是 https 加密、網址最大 1000 個字符、圖片長寬最大 240 x 240、圖片大小最大 1 MB***
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
+### 範例圖
+![](http://i.imgur.com/cDMPW6e.png)
+
 官方文檔：https://devdocs.line.me/en/#image
