@@ -1,3 +1,8 @@
+#### 快速連結
+- [類型：template (buttons)](#類型buttons)
+- [類型：template (confirm)](#類型confirm)
+- [類型：template (carousel)](#類型carousel)
+
 ### 類型：buttons
 我們要讓機器人回傳按鈕模板訊息，Json 格式如下：
 ```json
