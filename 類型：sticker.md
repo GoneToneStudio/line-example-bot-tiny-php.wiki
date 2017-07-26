@@ -30,4 +30,7 @@ if (strtolower($message['text']) == "sticker" || $message['text'] == "貼圖" ||
 ***貼圖 ID 查詢：https://devdocs.line.me/files/sticker_list.pdf***
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
+### 範例圖
+![](http://i.imgur.com/aVi1nfR.png)
+
 官方文檔：https://devdocs.line.me/en/#sticker
