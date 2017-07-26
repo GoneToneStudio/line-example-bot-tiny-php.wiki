@@ -38,4 +38,7 @@ if (strtolower($message['text']) == "location" || $message['text'] == "地址" |
 ***PS：網路上有工具可將地址轉換成經緯度***
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
+### 範例圖
+![](http://i.imgur.com/o8CXhpG.png)
+
 官方文檔：https://devdocs.line.me/en/#location
