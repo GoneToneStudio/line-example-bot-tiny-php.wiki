@@ -25,12 +25,12 @@ if (strtolower($message['text']) == "sticker" || $message['text'] == "貼圖" ||
 
 - 在 `type` 那我們設定 `sticker`，代表訊息類型為貼圖。
 - 在 `packageId` 那可以自行修改成您想讓機器人回復貼圖的貼圖包 ID。
-***貼圖 ID 查詢：https://devdocs.line.me/files/sticker_list.pdf***
+***貼圖 ID 查詢：https://developers.line.biz/media/messaging-api/messages/sticker_list.pdf***
 - 在 `stickerId` 那可以自行修改成您想讓機器人回復貼圖的貼圖 ID。
-***貼圖 ID 查詢：https://devdocs.line.me/files/sticker_list.pdf***
+***貼圖 ID 查詢：https://developers.line.biz/media/messaging-api/messages/sticker_list.pdf***
 - 判斷式中的 `$message['text']` 為使用者傳送的文字，您可自行修改判斷式。
 
 ### 範例圖
 ![](http://i.imgur.com/aVi1nfR.png)
 
-官方文檔：https://devdocs.line.me/en/#sticker
+官方文檔：https://developers.line.biz/en/reference/messaging-api#sticker-message
