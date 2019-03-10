@@ -33,4 +33,4 @@ if (strtolower($message['text']) == "image" || $message['text'] == "圖片"){
 ### 範例圖
 ![](http://i.imgur.com/cDMPW6e.png)
 
-官方文檔：https://devdocs.line.me/en/#image
+官方文檔：https://developers.line.biz/en/reference/messaging-api#image-message
