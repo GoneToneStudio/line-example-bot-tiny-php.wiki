@@ -158,7 +158,7 @@ if (strtolower($message['text']) == "confirm template" || $message['text'] == "�
 ![](http://i.imgur.com/F8FWKlu.png)
 
 ### 類型：carousel
-我們要讓機器人回傳旋轉木馬模板訊息，Json 格式如下：
+我們要讓機器人回傳輪播模板訊息，Json 格式如下：
 ```json
 {
     "type": "template",
