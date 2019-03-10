@@ -215,9 +215,9 @@ if (strtolower($message['text']) == "confirm template" || $message['text'] == "�
 }
 ```
 
-當機器人收到關鍵字訊息 `carousel template` 或 `旋轉木馬模板`，則回傳旋轉木馬模板，PHP 的寫法如下：
+當機器人收到關鍵字訊息 `carousel template` 或 `輪播模板`，則回傳輪播模板，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "carousel template" || $message['text'] == "旋轉木馬模板"){
+if (strtolower($message['text']) == "carousel template" || $message['text'] == "輪播模板"){
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
@@ -234,7 +234,7 @@ if (strtolower($message['text']) == "carousel template" || $message['text'] == "
                             'actions' => array(
                                 array(
                                     'type' => 'postback', // 類型 (回傳)
-                                    'label' => 'postback 1', // 標籤 1
+                                    'label' => 'postback example 1', // 標籤 1
                                     'data' => 'action=buy&itemid=123' // 資料
                                 ),
                                 array(
@@ -256,7 +256,7 @@ if (strtolower($message['text']) == "carousel template" || $message['text'] == "
                             'actions' => array(
                                 array(
                                     'type' => 'postback', // 類型 (回傳)
-                                    'label' => 'postback 2', // 標籤 1
+                                    'label' => 'postback example 2', // 標籤 1
                                     'data' => 'action=buy&itemid=123' // 資料
                                 ),
                                 array(
