@@ -88,4 +88,4 @@ if (strtolower($message['text']) == "imagemap" || $message['text'] == "圖像地
 ### 範例圖
 ![](http://i.imgur.com/qT504Qx.png)
 
-官方文檔：https://devdocs.line.me/en/#imagemap-message
+官方文檔：https://developers.line.biz/en/reference/messaging-api#imagemap-message
