@@ -41,4 +41,4 @@ if (strtolower($message['text']) == "location" || $message['text'] == "地址" |
 ### 範例圖
 ![](http://i.imgur.com/o8CXhpG.png)
 
-官方文檔：https://devdocs.line.me/en/#location
+官方文檔：https://developers.line.biz/en/reference/messaging-api#location-message
