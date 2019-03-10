@@ -295,4 +295,4 @@ if (strtolower($message['text']) == "carousel template" || $message['text'] == "
 ### 範例圖
 ![](http://i.imgur.com/akCtYO6.png)
 
-官方文檔：https://devdocs.line.me/en/#template-messages
+官方文檔：https://developers.line.biz/en/reference/messaging-api#template-messages
