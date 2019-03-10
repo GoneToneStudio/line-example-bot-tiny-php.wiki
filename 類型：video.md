@@ -33,4 +33,4 @@ if (strtolower($message['text']) == "video" || $message['text'] == "視頻" || $
 ### 範例圖
 ![](http://i.imgur.com/24fDSes.png)
 
-官方文檔：https://devdocs.line.me/en/#video
+官方文檔：https://developers.line.biz/en/reference/messaging-api#video-message
