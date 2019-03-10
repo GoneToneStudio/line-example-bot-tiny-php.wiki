@@ -29,4 +29,4 @@ if (strtolower($message['text']) == "text" || $message['text'] == "文字"){
 ### 範例圖
 ![](http://i.imgur.com/6MMPcZS.png)
 
-官方文檔：https://devdocs.line.me/en/#text
+官方文檔：https://developers.line.biz/en/reference/messaging-api#text-message
