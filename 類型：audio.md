@@ -42,4 +42,4 @@ if (strtolower($message['text']) == "audio" || $message['text'] == "音頻" || $
 ### 範例圖
 ![](http://i.imgur.com/3ILLWrJ.png)
 
-官方文檔：https://devdocs.line.me/en/#audio
+官方文檔：https://developers.line.biz/en/reference/messaging-api#audio-message
