@@ -9,7 +9,7 @@
 
 當機器人收到關鍵字訊息 `audio` 或 `音頻` 或 `音樂`，則回傳音頻，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "audio" || $message['text'] == "音頻" || $message['text'] == "音樂"){
+if (strtolower($message['text']) == "audio" || $message['text'] == "音頻" || $message['text'] == "音樂") {
     $audiofile = dirname(dirname(__FILE__)).'/assets/audios/example.ogg'; // 音樂文件路徑
     $audiofileurl = 'https://api.reh.tw/line/bot/example/assets/audios/example.ogg'; // 音樂文件網址
     
