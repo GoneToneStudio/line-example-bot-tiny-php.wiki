@@ -8,7 +8,7 @@
 
 當機器人收到關鍵字訊息 `text` 或 `文字`，則回傳 Hello, world!，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "text" || $message['text'] == "文字"){
+if (strtolower($message['text']) == "text" || $message['text'] == "文字") {
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
