@@ -215,7 +215,7 @@ if (strtolower($message['text']) == "confirm template" || $message['text'] == "�
 }
 ```
 
-當機器人收到關鍵字訊息 `carousel template` 或 `輪播模板` 或 `旋轉木馬模板`，則回傳輪播模板，PHP 的寫法如下：
+當機器人收到關鍵字訊息 `carousel template` 或 `旋轉木馬模板` 或 `輪播模板`，則回傳輪播模板，PHP 的寫法如下：
 ```php
 if (strtolower($message['text']) == "carousel template" || $message['text'] == "旋轉木馬模板" || $message['text'] == "輪播模板") {
     $client->replyMessage(array(
