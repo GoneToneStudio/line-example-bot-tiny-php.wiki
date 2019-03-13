@@ -9,7 +9,7 @@
 
 當機器人收到關鍵字訊息 `sticker` 或 `貼圖` 或 `貼紙`，則回傳貼圖，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "sticker" || $message['text'] == "貼圖" || $message['text'] == "貼紙"){
+if (strtolower($message['text']) == "sticker" || $message['text'] == "貼圖" || $message['text'] == "貼紙") {
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
