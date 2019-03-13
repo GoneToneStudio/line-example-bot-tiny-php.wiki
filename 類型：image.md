@@ -9,7 +9,7 @@
 
 當機器人收到關鍵字訊息 `image` 或 `圖片`，則回傳圖片，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "image" || $message['text'] == "圖片"){
+if (strtolower($message['text']) == "image" || $message['text'] == "圖片") {
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
