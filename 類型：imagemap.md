@@ -35,7 +35,7 @@
 
 當機器人收到關鍵字訊息 `imagemap` 或 `圖像地圖` 或 `圖片地圖`，則回傳圖片地圖，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "imagemap" || $message['text'] == "圖像地圖" || $message['text'] == "圖片地圖"){
+if (strtolower($message['text']) == "imagemap" || $message['text'] == "圖像地圖" || $message['text'] == "圖片地圖") {
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
