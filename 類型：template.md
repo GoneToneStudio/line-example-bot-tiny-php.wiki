@@ -37,7 +37,7 @@
 
 當機器人收到關鍵字訊息 `buttons template` 或 `按鈕模板`，則回傳按鈕模板，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "buttons template" || $message['text'] == "按鈕模板"){
+if (strtolower($message['text']) == "buttons template" || $message['text'] == "按鈕模板") {
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
@@ -116,7 +116,7 @@ if (strtolower($message['text']) == "buttons template" || $message['text'] == "�
 
 當機器人收到關鍵字訊息 `confirm template` 或 `確認模板`，則回傳確認模板，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "confirm template" || $message['text'] == "確認模板"){
+if (strtolower($message['text']) == "confirm template" || $message['text'] == "確認模板") {
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
@@ -217,7 +217,7 @@ if (strtolower($message['text']) == "confirm template" || $message['text'] == "�
 
 當機器人收到關鍵字訊息 `carousel template` 或 `輪播模板`，則回傳輪播模板，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "carousel template" || $message['text'] == "輪播模板"){
+if (strtolower($message['text']) == "carousel template" || $message['text'] == "輪播模板") {
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
