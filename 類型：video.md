@@ -9,7 +9,7 @@
 
 當機器人收到關鍵字訊息 `video` 或 `視頻` 或 `影片`，則回傳影片，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "video" || $message['text'] == "視頻" || $message['text'] == "影片"){
+if (strtolower($message['text']) == "video" || $message['text'] == "視頻" || $message['text'] == "影片") {
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
