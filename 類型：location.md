@@ -11,7 +11,7 @@
 
 當機器人收到關鍵字訊息 `location` 或 `地址` 或 `位置`，則回傳位置，PHP 的寫法如下：
 ```php
-if (strtolower($message['text']) == "location" || $message['text'] == "地址" || $message['text'] == "位置"){
+if (strtolower($message['text']) == "location" || $message['text'] == "地址" || $message['text'] == "位置") {
     $client->replyMessage(array(
         'replyToken' => $event['replyToken'],
         'messages' => array(
