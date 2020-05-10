@@ -13,3 +13,4 @@
 - [類型：template (buttons)](類型：template#類型buttons) > `buttons template` 或 `按鈕模板`
 - [類型：template (confirm)](類型：template#類型confirm) > `confirm template` 或 `確認模板`
 - [類型：template (carousel)](類型：template#類型carousel) > `carousel template` 或 `輪播模板`
+- [類型：template (image_carousel)](類型：template#類型image_carousel) > `image carousel template` 或 `圖片輪播模板`
